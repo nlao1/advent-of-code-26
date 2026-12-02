@@ -40,5 +40,4 @@ while len(unused_instructions) > 0:
     current_position = farthest
     unused_instructions.remove(farthest)
 
-
 print("maximum distance possible with rearranging: ", distance)

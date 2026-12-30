@@ -20,3 +20,8 @@ Finally! Graph search. The parsing in this one was really annoying to write thou
    algebra (I see something about Gaussian elimination in the subreddit) is
    sufficient, but I wasn't about to go figure out what exactly I needed to do
    there. It's not like I know enough linear algebra from college to solve that
+
+## Day 8
+
+I figured out that part 2 has to do with where it comes from, but I didn't
+really feel like writing a recurrence relation, solving an equation, etc.
